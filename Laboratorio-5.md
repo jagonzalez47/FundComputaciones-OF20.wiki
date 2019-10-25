@@ -2,7 +2,8 @@
 Desarrollar el algoritmo en lenguaje natural, el algoritmo orientado a datos y Miniespecificacion.
 ## 1. Obtención de Promedios
 
-Lenguaje Natural:
+Lenguaje Natural
+
 Inicio
 1. Ingrese cantidad de nota 1. 
 1. Ingrese cantidad de nota 2.
