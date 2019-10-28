@@ -1,4 +1,4 @@
-### Universidad Técnica Particular De Loja
+# Universidad Técnica Particular De Loja
 ## Carrera: Ingeniería en ciencias de la computación
 ## Asignatura: Fundamentos computacionales
 ## Nombre: Jandry Alcivar Gonzalez Palta
